@@ -1,0 +1,2 @@
+lookback,n_hold,exit_rank,market_filter,filter_ma,chosen_on
+10,10,50,TRUE,200,"2010 - 2018-12-31"
