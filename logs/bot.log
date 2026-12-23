@@ -1,0 +1,6 @@
+2026-12-23 16:06:21 Start. Endpoint: https://paper-api.alpaca.markets | DRY RUN | lookback 10, hold 10, exit rank 50, market filter TRUE 
+2026-12-23 16:06:22 Market filter: S&P 500 BELOW its 200-day average 
+2026-12-23 16:06:22 Signal date 2026-12-22 | equity $100,000.00 | cash $100,000.00 | held: (nothing) 
+2026-12-23 16:06:22 Target: (nothing) 
+2026-12-23 16:06:22 No trades today. 
+2026-12-23 16:06:22 Done. 
