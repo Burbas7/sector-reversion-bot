@@ -57,9 +57,8 @@ ticker no longer returns data.
 The dollar-neutral version turns over 63% of the portfolio per day, so 0.05% of cost per
 trade is enough to remove the whole edge. The long-only version trades 2.7 times a day and
 costs take about 8 points of return per year. Its higher return comes with much higher
-risk: lower Sharpe and deeper drawdowns than the index.
-
-![Version 1](results/equity.png)
+risk: lower Sharpe and deeper drawdowns than the index. Version 1 is also drawn in the
+chart of version 2 below.
 
 ### Version 2: fewer trades and a market filter, train/test split
 
