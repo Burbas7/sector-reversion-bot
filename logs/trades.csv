@@ -9,3 +9,7 @@
 "2026-12-24 15:26:34","buy","HD",10000,-0.06778,"pending_new",FALSE
 "2026-12-24 15:26:34","buy","AAPL",10000,-0.05253,"pending_new",FALSE
 "2026-12-24 15:26:35","buy","CMCSA",10000,-0.05252,"pending_new",FALSE
+"2026-12-30 20:53:04","sell","BMY",10009.79,0.00511,"pending_new",FALSE
+"2026-12-30 20:53:04","sell","MET",10009.22,0.00883,"pending_new",FALSE
+"2026-12-30 20:53:14","buy","MU",9919.46,-0.1008,"pending_new",FALSE
+"2026-12-30 20:53:14","buy","PFE",9919.46,-0.06928,"pending_new",FALSE
